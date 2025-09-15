@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>W-DEM Fornos Industriais</title>
+     <!-- Bootstrap CSS -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.1/font/bootstrap-icons.min.css" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-size: 1rem;
+        }
+        /* Cores principais */
+        :root {
+            --blue: #2980b9;
+            --black: #222;
+            --white: #fff;
+            --gray: #f8f9fa;
+            --shadow: 0 4px 24px rgba(0,0,0,0.08);
+        }
+        /* Navbar */
+        .navbar {
+            background: var(--blue) !important;
+            box-shadow: var(--shadow);
+        }
+        .navbar-brand {
+            color: var(--white) !important;
+            font-size: 1.5rem;
+            letter-spacing: 1px;
+        }
+        .nav-link {
+            color: var(--white) !important;
+            font-size: 1rem;
+            margin-right: 1rem;
+            transition: color 0.2s;
+        }
+        .nav-link:hover, .nav-link.active {
+            color: #f80828 !important;
+        }
+        /* Hero */
+        .hero {
+            min-height: 60vh;
+            background: linear-gradient(120deg, var(--blue) 60%, var(--black) 100%);
+            padding-top: 100px;
+            padding-bottom: 100px;
+        }
+        .hero h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            text-shadow: 0 2px 8px rgba(0,0,0,0.2);
+        }
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+        }
+        /* Botão personalizado */
+        .btn-blue {
+            background: var(--blue);
+            color: var(--white);
+            border: none;
+            border-radius: 2rem;
+            font-weight: bold;
+            transition: background 00.2s;
+        }
+        .btn-blue:hover {
+            background: #3498db;
+            color: #f50b16;
+        }
+        /* Cards de produto */
+        .card {
+            border-radius: 1.5rem !important;
+            box-shadow: var(--shadow);
+            transition: transform 0.2s;
+        }
+        .card:hover {
+            transform: translateY(-8px) scale(1.03);
+        }
+        .card-img-top {
+            border-radius: 11.5rem 1.5rem 0 0;
+            object-fit: cover;
+            height: 220px;
+        }
+        /* Títulos azuis */
+        .text-blue {
+            color: var(--blue) !important;
+        }
+        /* Formulário de contato */
+        form {
+            background: var(--gray);
+            border-radius: 1.5rem;
+            box-shadow: var(--shadow);
+        }
+        .form-label {
+            font-weight: bold;
+            color: var(--blue);
+        }
+        .form-control:focus {
+            border-color: var(--blue);
+            box-shadow: 0 0 0 0.2rem rgba(41,128,185,.25);
+        }
+        /* Rodapé */
+        footer {
+            background: var(--black);
+            color: var(--white);
+            border-top: 4px solid var(--blue);
+        }
+        footer h5 {
+            color: var(--blue);
+            font-weight: bold;
+        }
+        footer a {
+            color: var(--white);
+            transition: color 0.2s;
+        }
+        footer a:hover {
+            color: #f80915;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navbar Moderna -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-blue fixed-top shadow">
+        <div class="container-fluid">
+            <a class="navbar-brand fw-bold" href="                                
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="#inicio">Início</a></li>
+                    <li class="nav-item"><a class="nav-link" href="                            
+                    <li class="nav-item"><a class="nav-link" href="#empresa">Empresa</a></li>
+                    <li class="nav-item"><a class="nav-link" href="                          
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero d-flex align-items-center justify-content-center text-white text-center">
+        <div class="container">
+            <h1 class="fw-bold">Fornos Industriais de Alta Performance</h1>
+            <p>Soluções personalizadas para processos industriais eficientes</p>
+            <a href="#produtos" class="btn btn-blue">Conheça nossos produtos</a>
+        </div>
+    </section>
+
+    <!-- Produtos -->
+    <section id="produtos" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-4 text-blue">Nossos Fornos Industriais</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm border-0 rounded-4 overflow-hidden">
+                        <img src="imagens/forno eletrico.jpg" class="card-img-top">
+                        <div class="card-body">
+                            <h5 class="card-title text-blue">Forno Elétrico à Cadinho</h5>
+                            <p class="card-text">Ideal para fundição de alumínio</p>
+                            <button class="btn btn-blue w-100"><i class="bi bi-info-circle me-2"></i>Saiba Mais</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm border-0 rounded-4 overflow-hidden">
+                        <img src="imagens/Forno tratamento.jpg" class="card-img-top">
+                        <div class="card-body">
+                            <h5 class="card-title text-blue">Forno Elétrico de Tratamento</h5>
+                            <p class="card-text">Para tratamento do alumínio fundido</p>
+                            <button class="btn btn-blue w-100"><i class="bi bi-info-circle me-2"></i>Saiba Mais</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm border-0 rounded-4 overflow-hidden">
+                        <img src="imagens/estufa.jpg" class="card-img-top">
+                        <div class="card-body">
+                            <h5 class="card-title text-blue">Estufa Elétrica</h5>
+                            <p class="card-text">Projetada para processos de aquecimento</p>
+                            <button class="btn btn-blue w-100"><i class="bi bi-info-circle me-2"></i>Saiba Mais</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Empresa -->
+       <section id="sobre" class="py-5 bg-light">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h2 class="display-5 fw-bold mb-4">Sobre a Empresa</h2>
+                    <p>W-DEM Fornos Industriais é uma empresa com mais de 20 anos de experiência na fabricação de equipamentos para processos industriais, oferecendo soluções personalizadas e de alta qualidade.</p>
+                    <p>Nossa equipe de engenheiros e técnicos trabalha para atender às necessidades específicas de cada cliente, garantindo eficiência e segurança nos processos industriais.</p>
+                    <div class="d-flex gap-2">
+                        <a href="                                               
+                        <a href="#produtos" class="btn btn-outline-primary">Nossos Produtos</a>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <img src="imagens/equipe.jpg" class="img-fluid rounded-4 shadow">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contato -->
+    <section id="contato" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-4 text-blue">Entre em Contato</ <div class="row justify-content-center">
+                <div class="col-md-6">
+                    <form class="shadow p-4 rounded-4 bg-white">
+                        <div class="mb-3">
+                            <label for="nome" class="form-label">Nome</label>
+                            <input type="text" id="nome" class="form-control">
+                        </div>
+                        <div class="mb-3">
+                            <label for="email" class="form-label">Email</label>
+                            <input type="email" id="email" class="form-control">
+                        </div>
+                        <div class="mb-3">
+                            <label for="mensagem" class="form-label">Mensagem</label>
+                            <textarea id="mensagem" class="form-control" rows="4"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-blue w-100">Enviar Mensagem</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-black text-white py-4">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-4">
+                <h5 class="text-red">W-DEM</h5>
+                <p>Qualidade na fundição.</p>
+            </div>
+            <div class="col-md-4">
+                <h5>Links</h5>
+                <ul class="list-unstyled">
+                    <li><a href="                                                                 
+                    <li><a href="#produtos" class="text-white text-decoration-none">Produtos</a></li>
+                    <li><a href="                                                                  
+                </ul>
+            </div>
+            <div class="col-md-4">
+                <h5>Redes Sociais</h5>
+                <a href="#" class="text-white me-3"><i class="fab fa-facebook fa-lg"></i></a>
+                <a href="                                                                     
+                <a href="#" class="text-white"><i class="fab fa-twitter fa-lg"></i></a>
+            </div>
+        </div>
+        <div class="text-center mt-3">
+            <small>&copy; 2025 W-DEM. Todos os direitos reservados.</small>
+        </div>
+    </div>
+ <div></div>
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <h5><i class="bi bi-bootstrap"></i> W-DEM</h5>
+                    <p class="text-muted">Transformando a fundição.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <div class="mb-3">
+                        <a href="#" class="text-white me-3"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="text-white me-3"><i class="bi bi-twitter"></i></a>
+                        <a href="#" class="text-white me-3"><i class="bi bi-instagram"></i></a>
+                        <a href="#" class="text-white"><i class="bi bi-linkedin"></i></a>
+                    </div>
+                    <p class="text-muted mb-0">&copy; 2024 MeuSite. Todos os direitos reservados.</p>
+                </div>
+            </div>
+        </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Smooth Scrolling -->
+    <script>
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
